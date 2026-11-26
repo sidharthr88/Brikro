@@ -1,10 +1,11 @@
+
 import { Box, Button, Container, Typography } from "@mui/material";
 import { Link } from "react-router-dom";
 
 function Home() {
   return (
     <Box>
-
+      {/* HERO SECTION */}
       <Box
         sx={{
           minHeight: "calc(100vh - 80px)",
@@ -31,10 +32,7 @@ function Home() {
             <Typography
               variant="h1"
               sx={{
-                fontSize: {
-                  xs: "3rem",
-                  md: "5rem",
-                },
+                fontSize: { xs: "3rem", md: "5rem" },
                 fontWeight: 600,
                 lineHeight: 1.05,
                 mb: 3,
@@ -86,6 +84,7 @@ function Home() {
         </Container>
       </Box>
 
+      {/* WHY BRIKRO SECTION */}
       <Box sx={{ py: { xs: 8, md: 12 } }}>
         <Container maxWidth="lg">
           <Typography
@@ -103,10 +102,7 @@ function Home() {
           <Typography
             variant="h2"
             sx={{
-              fontSize: {
-                xs: "2rem",
-                md: "3rem",
-              },
+              fontSize: { xs: "2rem", md: "3rem" },
               fontWeight: 500,
               maxWidth: "700px",
               mb: 7,
@@ -125,7 +121,6 @@ function Home() {
               gap: 3,
             }}
           >
-  
             <Box
               sx={{
                 p: 4,
@@ -233,129 +228,97 @@ function Home() {
           </Box>
         </Container>
       </Box>
+
+      {/* EXPLORE BRIKRO SECTION */}
       <Box sx={{ py: { xs: 8, md: 12 } }}>
-  <Container maxWidth="lg">
-    <Typography
-      sx={{
-        color: "primary.main",
-        fontWeight: 600,
-        letterSpacing: "0.12em",
-        fontSize: "0.85rem",
-        mb: 2,
-      }}
-    >
-      EXPLORE BRIKRO
-    </Typography>
+        <Container maxWidth="lg">
+          <Typography
+            sx={{
+              color: "primary.main",
+              fontWeight: 600,
+              letterSpacing: "0.12em",
+              fontSize: "0.85rem",
+              mb: 2,
+            }}
+          >
+            EXPLORE BRIKRO
+          </Typography>
 
-    <Typography
-      variant="h2"
-      sx={{
-        fontSize: {
-          xs: "2rem",
-          md: "3rem",
-        },
-        fontWeight: 500,
-        maxWidth: "750px",
-        mb: 3,
-      }}
-    >
-      Find the materials your next project needs.
-    </Typography>
+          <Typography
+            variant="h2"
+            sx={{
+              fontSize: { xs: "2rem", md: "3rem" },
+              fontWeight: 500,
+              maxWidth: "750px",
+              mb: 3,
+            }}
+          >
+            Find the materials your next project needs.
+          </Typography>
 
-    <Typography
-      sx={{
-        color: "text.secondary",
-        fontSize: "1.1rem",
-        lineHeight: 1.8,
-        maxWidth: "700px",
-      }}
-    >
-      From bricks and tiles to steel, wood, doors, windows and more,
-      discover reusable materials from construction projects and give
-      them a second life.
-    </Typography>
-  </Container>
-</Box>
+          <Typography
+            sx={{
+              color: "text.secondary",
+              fontSize: "1.1rem",
+              lineHeight: 1.8,
+              maxWidth: "700px",
+            }}
+          >
+            From bricks and tiles to steel, wood, doors, windows and more,
+            discover reusable materials from construction projects and give
+            them a second life.
+          </Typography>
+        </Container>
+      </Box>
 
-    <Box
-      sx={{
-        py: { xs: 10, md: 14 },
-        borderTop: "1px solid #262626",
-        borderBottom: "1px solid #262626",
-        textAlign: "center",
-      }}
-    >
-      <Container maxWidth="md">
-        <Typography
-          variant="h2"
-          sx={{
-            fontSize: {
-              xs: "2.2rem",
-              md: "3.5rem",
-            },
-            fontWeight: 500,
-            mb: 3,
-          }}
-        >
-          Give your materials a second life.
-        </Typography>
+      {/* CALL TO ACTION SECTION */}
+      <Box
+        sx={{
+          py: { xs: 10, md: 14 },
+          borderTop: "1px solid #262626",
+          borderBottom: "1px solid #262626",
+          textAlign: "center",
+        }}
+      >
+        <Container maxWidth="md">
+          <Typography
+            variant="h2"
+            sx={{
+              fontSize: { xs: "2.2rem", md: "3.5rem" },
+              fontWeight: 500,
+              mb: 3,
+            }}
+          >
+            Give your materials a second life.
+          </Typography>
 
-        <Typography
-          sx={{
-            color: "text.secondary",
-            fontSize: "1.1rem",
-            lineHeight: 1.7,
-            maxWidth: "650px",
-            mx: "auto",
-            mb: 4,
-          }}
-        >
-          Find reusable materials for your next project or turn your
-          surplus into value.
-        </Typography>
+          <Typography
+            sx={{
+              color: "text.secondary",
+              fontSize: "1.1rem",
+              lineHeight: 1.7,
+              maxWidth: "650px",
+              mx: "auto",
+              mb: 4,
+            }}
+          >
+            Find reusable materials for your next project or turn your
+            surplus into value.
+          </Typography>
 
-        <Button
-          component={Link}
-          to="/materials"
-          variant="contained"
-          color="primary"
-          size="large"
-        >
-          Explore BRIKRO
-        </Button>
-      </Container>
+          <Button
+            component={Link}
+            to="/materials"
+            variant="contained"
+            color="primary"
+            size="large"
+          >
+            Explore BRIKRO
+          </Button>
+        </Container>
+      </Box>
     </Box>
-<Box
-  component="footer"
-  sx={{
-    py: 4,
-    borderTop: "1px solid #262626",
-    textAlign: "center",
-  }}
->
-  <Container maxWidth="lg">
-    <Typography
-      sx={{
-        color: "text.secondary",
-        fontSize: "0.85rem",
-        mb: 1,
-      }}
-    >
-      Smart Supplies. Smart Savings. Smarter Sites.
-    </Typography>
-
-    <Typography
-      sx={{
-        color: "#666666",
-        fontSize: "0.7rem",
-      }}
-    >
-      © 2026 BRIKRO. All rights reserved. | Privacy Policy | Terms of Service
-    </Typography>
-  </Container>
-</Box>
-</Box>
-);
+  );
 }
 
 export default Home;
